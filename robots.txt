@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /qr/
+
+Sitemap: https://remont-holodilnikov43.ru/sitemap.xml
